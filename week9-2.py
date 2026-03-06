@@ -1,0 +1,12 @@
+
+f = open("demo.txt", "w+")
+f.write("Hello Python World")
+f.flush()   
+print("Position after write:", f.tell())
+f.seek(0)
+print("Position after seek(0):", f.tell())
+print("Reading 5 chars:", f.read(5))
+f.seek(6, 0)
+print("Position after seek(6,0):", f.tell())
+print("Reading next 6 chars:", f.read(6))
+f.close()
